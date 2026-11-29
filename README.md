@@ -15,7 +15,7 @@
 ---
 
 <p align="center">
-  <img src="figures/Trikaal_Darshi_Celestial_Kundli.png"
+  <img src="Figures/Trikaal_Darshi_Celestial_Kundli.png"
        alt="Trikaal Darshi Computational Divisional Charts"
        width="850">
 </p>
@@ -68,7 +68,7 @@ and independent statistical validation.
 ## Research Overview
 
 <p align="center">
-  <img src="figures/Trikaal_Darshi_Premium_Infographic.png"
+  <img src="Figures/Trikaal_Darshi_Premium_Infographic.png"
        alt="Trikaal Darshi Research Overview"
        width="850">
 </p>
@@ -225,7 +225,7 @@ has not yet been established.
 ### 1. Divisional Chart Sensitivity Analysis
 
 <p align="center">
-  <img src="figures/Sensitivity%20of%20divisional%20charts.png"
+  <img src="Figures/Sensitivity%20of%20divisional%20charts.png"
        alt="Sensitivity of Divisional Charts"
        width="850">
 </p>
@@ -248,7 +248,7 @@ birth time.
 ### 2. Birth-Time Feature Stability
 
 <p align="center">
-  <img src="figures/Sensitivity.png"
+  <img src="Figures/Sensitivity.png"
        alt="Birth-Time Feature Stability"
        width="850">
 </p>
@@ -314,7 +314,7 @@ accuracy or general population-level findings.
 ### 3. Planetary Angular Separation
 
 <p align="center">
-  <img src="figures/Planetary_Separation.png"
+  <img src="Figures/Planetary_Separation.png"
        alt="Planetary Angular Separation Matrix"
        width="850">
 </p>
