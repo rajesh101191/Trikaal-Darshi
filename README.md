@@ -26,7 +26,7 @@ validation of predetermined beliefs.
 
 ## Research Overview
 
-![Research Infographic](figures/Trikaal_Darshi_Research_Infographic.png)
+![Research Infographic](figures/Trikaal_Darshi_Premium_Infographic.png)
 
 ## Research Objectives
 
